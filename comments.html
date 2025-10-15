@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BH Web Assignment- Comments</title>
+    <link rel="stylesheet" href="websystems.css">
+</head>
+<body>
+    <div id="heading">
+        <h1><span class="letter">B</span>arrett <span class="letter">H</span>olsapple's Website</h1>
+        <ul class="navigation">
+            <li><a href="index.html">Index</a></li>
+            <li><a href="past.html">Past</a></li>
+            <li><a href="future.html">Future</a></li>
+            <li><a href="comments.html" class="current" >Comments</a></li>
+        </ul>
+    </div>
+    <div id="page">
+        <h2>Pages and Navigation</h2>
+        <p>
+            This website is composed of four pages: index, past, future, and comments. Each of these pages are linked through the navigation bar at the top of every 
+            screen in the header. Each box with a page name inside are linked to an a element with a href bringing you to the corresponding html document to run.
+            Whatever page the user is currently on, the navigation bar will show that option bolded and highlighted in a light green to signify this.
+            As the user hovers over the page options, the button switches to having a grey background and the word becomes underlined. 
+        </p>
+        <p>
+            All html pages have shared styling through a link at the top of each HTML document to a CSS document containing CSS code to format and style the website.
+        </p>
+        <img src="images/stylingdiagram.jpg" alt="diagram with box for each document with websystems.css pointing at the other four" title="diagram with box for each document with websystems.css pointing at the other four" class="stylediagram">
+        <h2>Internal Structure</h2>
+        <p>
+            Each page body has the same general structure with these three sections:
+            <ol class="comments">
+                <li>
+                    <span class="comments">Header (div#heading)</span>- This section includes identical content no matter what page in the site you are on. 
+                    It includes the website title as the h1 element. Within the h1, the first letters of my first and last name are grouped in 
+                    the span under the class "letter", which allows me to make a slight change to just my initals. The header also includes the navigation 
+                    bar made through a styled unordered list under the class "navigation". As mentioned before, the user is able to interact with the navigation bar by
+                    hovering or clicking on the page options.
+                </li>
+                <li>
+                    <span class="comments">Footer (div#footer)</span>- This section is the last section of content on each page and is also identical. It provides a clear
+                    closure and continues the consistency and cohesivness of the website. By including only my initials, the class name, and the year, the simplicity 
+                    helps to wrap up the page and reemphasize some important information.
+                </li>
+                <li>
+                    <span class="comments">Main Content (div#page)</span>- This section includes everything between the header and footer. While the other two divs stay consistent as one
+                    go from page to page, this section is where the content is dependent on what page you are exploring. For the most part, this content section is made
+                    up of an h2 element, displaying the topic of the following paragraph, and a p element, with a corresponding paragraph. 
+                    <ul class="contentinfo">
+                        <li>
+                            <span class="comments">Past Page Specific</span>- There is further division within the content div for this page. The first two paragraphs 
+                            have an image that goes along with each and my method of placing them next to each other horizonatally included making another div, div#background 
+                            and div#highschool, for each topic. This page also features a table below the third paragraph but does not require its own div and is found in 
+                            the main div.
+                        </li>    
+                    </ul>
+                </li>
+            </ol>
+            <p>This structure and segmentation not only helps in organizing the content logically, but also allows the user to easily navigate and understand the website's content.
+                <br>Below is a diagram of the structure of most pages on the left and of the past page on the right:
+            </p>
+            <img src="images/divdiagram.jpg" alt="diagram of webpage as described" title="diagram of webpage as described" class="diagram">
+            <img src="images/divdiagrampast.jpg" alt="diagram of past webpage as described" title="diagram of past webpage as described" class="diagram">
+        <h2>Styles</h2>
+        <p>
+            As stated before, all stying is done through the externally linked css style page. By linking all html documents to one styles page, 
+            it ensures that all elements and styling remain consistent and cohesive throughout the site. 
+        </p>
+        <p>
+            Within the CSS and HTML code, I use a mix of elements, ids, classes, and pseudo selectors to assign styles. The elements, h1, h2, p, and body, are all univerally
+            formatted and keep the margins, color, font, size and spacing consistent as you navigate through all the pages. I used the div ids to format sections of all of the pages,
+            such as the universal header and footer, to make sure only that section of the page received that specific type of formatting. I used the classes to target specific sections
+            on specific pages, such as targeting a specific list, image, or table, to ensure that only the specific item that I want is recieving that styling. 
+            Lastly, I only used the pseudo selector once to allow my navigation bar to be interactive and become a different color when the user hovers over it.
+        </p>
+        <table>
+            <tr>
+                <th>Elements</th>
+                <td>h1, h2, body, p</td>
+            </tr>
+            <tr>
+                <th>Ids</th>
+                <td>div#heading, div#page, div#footer, div#background, div#highschool</td>
+            </tr>
+            <tr>
+                <th>Classes</th>
+                <td>.navigation, .current, .schedule, .selfie, .senior, .comments, .letter, .contentinfo, .diagram</td>
+            </tr>
+            <tr>
+                <th>Pseudo Selector</th>
+                <td>:hover</td>
+            </tr>
+        </table>
+        <h2>Graphic Design</h2>
+        <p>
+            I choose to use 6 colors throughout my website. Originally, I had my website be mostly black and dark grey with accents of red but once I starting navigating it,
+            I found that the website looked immature and some pieces of text were difficult to make out. I then went on the internet for inspiration and found that most 
+            websites have a white or very light background. After this realization, I also made it so the majority of my site is made up of white and light greys.
+            I feel this gives the page a much cleaner look compared to before and allows the user to easily see the content. I knew my site couldn't just be black and white
+            and needed to add some character through a brighter color. Recently, I have found myself very attracted to the color green and have bought many clothing items and 
+            other things in that, so I felt it was only appropriate this be the color I choose. After trying several shades of a dark emerald or forest green, I finally found one that 
+            was vibrant enough, but still had a professional website look to it. I decided to make the background of the title of my website this color as well as anywhere I felt 
+            needed a little more going on. I had originally had the paragraph text color set to black, but felt that the black contrasted too much with the whites and greys
+            and decided to change it to a dark grey to make all the colors more cohesive while still contrasting the backdrop enough to remain very readable.
+        </p>
+        <img src="images/colors.jpg" alt="color pallet with a dark green, light green, white, and three different shades of grey" title="color pallet with a dark green, light green, white, and three different shades of grey" class="colors">
+        <p>
+            I used the sans-serif font Lato, because I felt it had a modern vibe but yet was still very readable. I also had varying font sizes throughout the site with
+            the title being the largest and the paragraph and table content being the smallest creating a clear hierarcy of information and help guide the user through.
+            A last minute touch on my title ended up being one of my favorite features of the website. I used a span around the first letter of my first and last name 
+            and changes them to a bigger font size and fancier font along with adding a slight glowy shadow. Doing all this allowed for the user;s eye to be drawn more to the title 
+            and put an emphasize on my initals. 
+        </p>
+        <h2>Accessibility</h2>
+        <p>
+            I made sure to provide alt tags for every image I used as well as a title so when you hover over a picture, the same description used in the alt tag appears.
+            The greens that were used in my website were also made sure to be light and dark enough so that if a person is colorblind in any way, they are still able to 
+            access and use my website. The site is also completely able to run and be navigated without CSS. When the styles are disabled, the content is still displayed in 
+            a logical order and all links are still usable. Since my code uses standard HTML elements, readers are still able to access the content on the pages. Something 
+            else to note is that the navigation buttons are made big enough so that they are easily clickable for people who may have motor impairments. They are also based 
+            on standard a tags so keyboard users are able to navigate that way.
+        </p>
+        <h2>Images</h2>
+        <p>
+            All images used in my website were either taken by me or created by me on Powerpoint.
+        </p>
+    </div>
+    <div id="footer">
+        BH Web Systems 2025
+    </div>   
+</body>
+</html>
